@@ -1,0 +1,20 @@
+{
+ "urls": [
+  {
+   "url": "https://cdn.jsdelivr.net/gh/muzick369/xhtg@main/api1.json",
+   "name": "摸鱼 · 178站"
+  },
+  {
+   "url": "https://cdn.jsdelivr.net/gh/muzick369/xhtg@main/fun.json",
+   "name": "青柠· 87站"
+  },
+  {
+   "url": "https://cdn.jsdelivr.net/gh/muzick369/xhtg@main/cy.json",
+   "name": "初忆· 93站"
+  },
+  {
+   "url": "https://cdn.jsdelivr.net/gh/muzick369/xhtg@main/99188.json",
+   "name": "qist· 73站"
+  }
+ ]
+}
