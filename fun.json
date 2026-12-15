@@ -157,7 +157,7 @@
   {
    "key": "Jable",
    "name": "Jable[js]",
-   "jar": "https://cdn.jsdelivr.net/gh/muzick369/xhtg@main/gm.zip",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/muzick369/xhtg/main/gm.zip",
    "type": 3,
    "quickSearch": 1,
    "searchable": 1,
@@ -210,7 +210,7 @@
   {
    "key": "netflav",
    "name": "netflav[js]",
-   "jar": "https://cdn.jsdelivr.net/gh/muzick369/xhtg@main/gm.zip",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/muzick369/xhtg/main/gm.zip",
    "type": 3,
    "quickSearch": 1,
    "searchable": 1,
@@ -263,7 +263,7 @@
   {
    "key": "123av",
    "name": "123AV[js]",
-   "jar": "https://cdn.jsdelivr.net/gh/muzick369/xhtg@main/gm.zip",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/muzick369/xhtg/main/gm.zip",
    "type": 3,
    "quickSearch": 1,
    "searchable": 1,
@@ -318,7 +318,7 @@
   {
    "key": "MissAV",
    "name": "MissAV[js]",
-   "jar": "https://cdn.jsdelivr.net/gh/muzick369/xhtg@main/gm.zip",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/muzick369/xhtg/main/gm.zip",
    "type": 3,
    "quickSearch": 1,
    "searchable": 1,
@@ -374,7 +374,7 @@
   {
    "key": "supjav",
    "name": "SupJav[js]",
-   "jar": "https://cdn.jsdelivr.net/gh/muzick369/xhtg@main/gm.zip",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/muzick369/xhtg/main/gm.zip",
    "type": 3,
    "quickSearch": 0,
    "searchable": 1,
@@ -445,7 +445,7 @@
   {
    "key": "xojav",
    "name": "xojav[js]",
-   "jar": "https://cdn.jsdelivr.net/gh/muzick369/xhtg@main/gm.zip",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/muzick369/xhtg/main/gm.zip",
    "type": 3,
    "quickSearch": 1,
    "searchable": 1,
@@ -1705,6 +1705,6 @@
   "mgtv",
   "wasu"
  ],
- "spider": "https://cdn.jsdelivr.net/gh/muzick369/xhtg@main/pg.zip",
+ "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/muzick369/xhtg/main/pg.zip",
  "logo": "https://cdn.jsdelivr.net/gh/cluntop/tvbox@main/img/pg.gif"
 }

@@ -1,5 +1,5 @@
 {
- "spider": "https://cdn.jsdelivr.net/gh/muzick369/xhtg@main/spider.zip",
+ "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/muzick369/xhtg/main/spider.zip",
  "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
  "logo": "http://127.0.0.1:9978/file/TVBox/logo.png",
  "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
